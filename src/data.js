@@ -6,6 +6,10 @@ export const featuredProjects = [
     tech: ["Python", "PyTorch", "torchvision", "scikit-learn", "Kaggle"],
     github: "https://github.com/RamDk1/mars_terrain_classifier",
     demo: "",
+    images: [
+      { src: "/projects/mars_classes.png", label: "Terrain classes" },
+      { src: "/projects/confusion_matrix.png", label: "Confusion matrix" },
+    ],
   },
 ];
 

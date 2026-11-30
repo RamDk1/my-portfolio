@@ -33,8 +33,8 @@ export default function Contact() {
           Get In Touch
         </h2>
         <p className="text-lg mb-12">
-          I'm an AI Engineering student at ASU 
-          building machine learning and robotics systems for space exploration.
+          I'm always open to talking about research opportunities, internships, 
+          or anything related to AI, robotics, and space. Feel free to reach out!
         </p>
 
         <button
@@ -79,7 +79,7 @@ export default function Contact() {
           className="inline-flex items-center gap-2 hover:text-(--accent) transition"
         >
           <GithubIcon size={16} />
-          Built by Your Name
+          Built by Ramses Rodriguez
         </a>
       </footer>
     </>

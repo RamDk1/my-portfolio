@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import SectionHeading from "./SectionHeading";
+import ProjectGallery from "./ProjectGallery";
 import { GithubIcon, ExternalIcon } from "./Icons";
 import { featuredProjects, otherProjects } from "../data";
 
@@ -36,7 +37,7 @@ export default function Projects() {
       <SectionHeading number="02" title="Some Things I've Built" />
 
       {/* Featured projects */}
-      <div className="space-y-10">
+      <div className="space-y-12">
         {featuredProjects.map((project) => (
           <motion.div
             key={project.title}
@@ -44,14 +45,42 @@ export default function Projects() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="rounded-lg p-8 bg-(--light-navy) border border-transparent hover:border-(--accent)/30 transition"
+            className="grid md:grid-cols-2 gap-8 items-center rounded-lg p-6 md:p-8 bg-(--light-navy) border border-transparent hover:border-(--accent)/30 transition"
           >
-            <p className="font-mono text-sm text-(--accent) mb-2">Featured Project</p>
-            <h3 className="text-2xl font-bold text-(--lightest-slate) mb-4">{project.title}</h3>
-            <p className="mb-5 max-w-2xl">{project.description}</p>
-            <div className="flex flex-wrap items-center justify-between gap-4">
+            {/* Images */}
+            {project.images && project.images.length > 0 && (
+              <ProjectGallery images={project.images} title={project.title} />
+            )}
+
+            {/* Text */}
+            <div>
+              <p className="font-mono text-sm text-(--accent) mb-2">Featured Project</p>
+              <h3 className="text-2xl font-bold text-(--lightest-slate) mb-4">{project.title}</h3>
+              <p className="mb-5">{project.description}</p>
               <TechList tech={project.tech} />
-              <ProjectLinks project={project} size={22} />
+
+              <div className="flex flex-wrap items-center gap-4 mt-6">
+                {project.github && (
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    className="inline-flex items-center gap-2 px-4 py-2 border rounded font-mono text-sm text-(--accent) border-(--accent) hover:bg-(--accent)/10 transition"
+                  >
+                    <GithubIcon size={16} />
+                    View Code
+                  </a>
+                )}
+                {project.demo && (
+                  <a
+                    href={project.demo}
+                    target="_blank"
+                    className="inline-flex items-center gap-2 px-4 py-2 border rounded font-mono text-sm text-(--accent) border-(--accent) hover:bg-(--accent)/10 transition"
+                  >
+                    <ExternalIcon size={16} />
+                    Live Demo
+                  </a>
+                )}
+              </div>
             </div>
           </motion.div>
         ))}

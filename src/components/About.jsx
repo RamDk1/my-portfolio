@@ -36,7 +36,7 @@ export default function About() {
         </p>
         <p>
           I've always been fascinated by space, and I want to spend my career building the intelligent 
-          systems that help us explore it.
+          systems that help us explore it. My goal is to pursue a PhD in robotics and AI for space exploration.
         </p>
         <p>
           I like learning by building things. I started by assembling custom PCs from scratch and selling them. 
@@ -44,7 +44,7 @@ export default function About() {
           HiRISE orbital images. Next, I'm diving into robotics with ROS 2 and simulation tools like Gazebo and PX4.
         </p>
         <p>
-          When I'm not coding, you'll find me playing soccer.
+          When I'm not coding, you'll find me playing soccer, watching baseball or reading/watching sci-fi.
         </p>
         <p>Here are a few technologies I've been working with recently:</p>
 
