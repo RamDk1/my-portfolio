@@ -44,7 +44,7 @@ export default function About() {
           HiRISE orbital images. Next, I'm diving into robotics with ROS 2 and simulation tools like Gazebo and PX4.
         </p>
         <p>
-          When I'm not coding, you'll find me playing soccer, watching baseball or reading/watching sci-fi.
+          When I'm not coding, you'll find me playing soccer, watching baseball or watching Interstellar for the nth time.
         </p>
         <p>Here are a few technologies I've been working with recently:</p>
 
