@@ -18,7 +18,7 @@ export default function About() {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.6 }}
-      className="py-24"
+      className="py-16"
     >
       <h2
         className="flex items-center gap-4 text-2xl md:text-3xl font-bold mb-10"

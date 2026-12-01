@@ -1,17 +1,30 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap");
 @import "tailwindcss";
 
 :root {
-  --navy: #0a0908;            /* negro espacio profundo (fondo) */
-  --light-navy: #16140f;      /* negro cálido (tarjetas) */
-  --slate: #a39e8f;           /* polvo / arena (texto normal) */
-  --lightest-slate: #ede6d6;  /* blanco cálido (títulos) */
-  --accent: #f0893a;          /* dorado del disco de acreción (acento) */
+  --navy: #2a0e04;           /* fondo naranja quemado */
+  --light-navy: #3d1708;     /* tarjetas */
+  --slate: #f3c9b0;          /* texto normal */
+  --lightest-slate: #fff3ea; /* títulos */
+  --accent: #ff8a3d;         /* naranja brillante */
+}
+
+@theme {
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
 }
 
 body {
-  background: var(--navy);
+  background-color: var(--navy);
   color: var(--slate);
-  font-family: Inter, system-ui, sans-serif;
+  font-family: var(--font-sans);
+  /* Futuristic grid + glow */
+  background-image:
+    radial-gradient(circle at 75% 15%, color-mix(in srgb, var(--accent) 25%, transparent), transparent 45%),
+    linear-gradient(color-mix(in srgb, var(--accent) 7%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--accent) 7%, transparent) 1px, transparent 1px);
+  background-size: 100% 100%, 48px 48px, 48px 48px;
+  background-attachment: fixed;
 }
 
 html { scroll-behavior: smooth; }
