@@ -12,7 +12,7 @@ export default function Navbar() {
       initial={{ opacity: 0, y: -20 }}
       animate={{ opacity: 1, y: 0 }}
       className="fixed top-0 left-0 right-0 z-50 backdrop-blur-md"
-      style={{ background: "rgba(10, 25, 47, 0.85)" }}
+      style={{ background: "rgba(8, 8, 10, 0.85)" }}
     >
       <div className="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
         <a

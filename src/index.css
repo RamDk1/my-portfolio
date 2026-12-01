@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --navy: #08080a;            /* negro espacio profundo (fondo) */
+  --navy: #0a0908;            /* negro espacio profundo (fondo) */
   --light-navy: #16140f;      /* negro cálido (tarjetas) */
   --slate: #a39e8f;           /* polvo / arena (texto normal) */
   --lightest-slate: #ede6d6;  /* blanco cálido (títulos) */
